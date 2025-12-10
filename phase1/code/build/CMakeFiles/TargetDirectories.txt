@@ -1,0 +1,7 @@
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/engine.exe.dir
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/generator.exe.dir
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/utils_lib.dir
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/tinyxml_lib.dir
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/config_lib.dir
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/edit_cache.dir
+/Users/martimr/Desktop/CG/CG-project/phase1/code/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/Library/Developer/CommandLineTools/usr/bin/ar qc libconfig_lib.a CMakeFiles/config_lib.dir/engine/xml_parser.cpp.o CMakeFiles/config_lib.dir/engine/catmull.cpp.o
+/Library/Developer/CommandLineTools/usr/bin/ranlib libconfig_lib.a

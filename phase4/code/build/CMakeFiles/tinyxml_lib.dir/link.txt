@@ -1,0 +1,2 @@
+/Library/Developer/CommandLineTools/usr/bin/ar qc libtinyxml_lib.a CMakeFiles/tinyxml_lib.dir/tinyxml/tinystr.cpp.o CMakeFiles/tinyxml_lib.dir/tinyxml/tinyxmlerror.cpp.o CMakeFiles/tinyxml_lib.dir/tinyxml/tinyxmlparser.cpp.o CMakeFiles/tinyxml_lib.dir/tinyxml/tinyxml.cpp.o
+/Library/Developer/CommandLineTools/usr/bin/ranlib libtinyxml_lib.a

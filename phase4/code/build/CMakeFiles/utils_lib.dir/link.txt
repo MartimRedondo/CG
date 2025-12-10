@@ -1,0 +1,2 @@
+/Library/Developer/CommandLineTools/usr/bin/ar qc libutils_lib.a CMakeFiles/utils_lib.dir/utils/point.cpp.o CMakeFiles/utils_lib.dir/utils/figure.cpp.o CMakeFiles/utils_lib.dir/utils/triangle.cpp.o CMakeFiles/utils_lib.dir/utils/matrix.cpp.o
+/Library/Developer/CommandLineTools/usr/bin/ranlib libutils_lib.a
